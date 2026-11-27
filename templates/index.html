@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Menú Principal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="menu">
+        <a class="boton-menu uno" href="{{ url_for('ejercicio1') }}">EJERCICIO 1</a>
+        <a class="boton-menu dos" href="{{ url_for('ejercicio2') }}">EJERCICIO 2</a>
+    </div>
+</body>
+</html>

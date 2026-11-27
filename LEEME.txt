@@ -1,0 +1,7 @@
+Repositorio GitHub: https://github.com/Kusanagi669/Examen-Asignatura-Programacion-Web/upload/main
+
+Ejecución:
+  pip install -r requirements.txt
+  python main.py
+  
+Abrir http://127.0.0.1:5000
